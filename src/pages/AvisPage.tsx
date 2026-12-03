@@ -328,7 +328,7 @@ function PhotoPicker({
           disabled={preparing}
           className="flex w-full items-center gap-4 border border-dashed border-line px-4 py-4 text-left transition-colors duration-200 hover:border-blue disabled:opacity-60"
         >
-          <span className="flex size-12 shrink-0 items-center justify-center rounded-full bg-bg text-blue" aria-hidden="true">
+          <span className="flex size-12 shrink-0 items-center justify-center rounded-full bg-[#eef4fb] text-blue" aria-hidden="true">
             <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
               <path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z" />
               <circle cx="12" cy="13.5" r="3.5" />
