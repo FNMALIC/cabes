@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
+import { JobApplicationForm } from "../components/JobApplicationForm";
 import { Modal } from "../components/Modal";
 import { PageHero } from "../components/PageHero";
 import { Reveal } from "../components/Reveal";
@@ -11,10 +12,6 @@ const API_URL = import.meta.env.VITE_API_URL;
 export function CarrieresPage() {
   const { jobOffers, loading } = useJobOffers();
   const [selectedJob, setSelectedJob] = useState<JobOffer | null>(null);
-
-  const handleApplyClick = (title: string) => {
-    window.location.href = `mailto:expresscabinet@yahoo.fr?subject=CANDIDATURE - ${encodeURIComponent(title.toUpperCase())}`;
-  };
 
   return (
     <>
@@ -138,17 +135,7 @@ export function CarrieresPage() {
                 </p>
               </div>
 
-              <div className="mt-10 border-t border-line pt-8">
-                <button
-                  onClick={() => handleApplyClick(selectedJob.title)}
-                  className="inline-block rounded-[3px] bg-gold px-8 py-4 text-base font-semibold text-blue-night transition hover:-translate-y-0.5 hover:shadow-lg"
-                >
-                  Postuler à cette offre
-                </button>
-                <p className="mt-4 text-xs text-slate-400">
-                  En cliquant sur postuler, votre messagerie par défaut s'ouvrira pour envoyer votre candidature à expresscabinet@yahoo.fr.
-                </p>
-              </div>
+              <JobApplicationForm key={selectedJob.id} job={selectedJob} />
             </div>
           </div>
         )}
