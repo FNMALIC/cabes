@@ -114,10 +114,10 @@ export function JobApplicationForm({ job }: { job: JobOffer }) {
       </div>
 
       <FilePicker id={`${id}-cv`} label="CV" action="Téléverser votre CV" required file={cv} onChange={setCv} />
-      <FilePicker id={`${id}-letter`} label="Lettre de motivation" action="Téléverser votre lettre" file={letter} onChange={setLetter} />
+      <FilePicker id={`${id}-letter`} label="Lettre de motivation" action="Téléverser votre lettre de motivation" file={letter} onChange={setLetter} />
 
       <p className="mb-5 text-xs text-muted">
-        Vos informations et documents sont transmis par email au cabinet, uniquement pour étudier votre candidature.
+        Vos informations et documents sont transmis au cabinet, uniquement pour étudier votre candidature.
       </p>
 
       {error ? (
